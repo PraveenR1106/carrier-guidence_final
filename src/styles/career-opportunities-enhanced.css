@@ -1,0 +1,219 @@
+/* 🌿 Light Pastel Career Opportunities CSS */
+
+.career-opportunities-container {
+  background: #f9fafc;
+  min-height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Animated Background */
+.career-opportunities-container::before,
+.career-opportunities-container::after {
+  content: '';
+  position: fixed;
+  border-radius: 50%;
+  background: rgba(173, 216, 230, 0.2);
+  animation: float 6s ease-in-out infinite;
+}
+
+.career-opportunities-container::before {
+  top: 15%;
+  left: 10%;
+  width: 150px;
+  height: 150px;
+}
+
+.career-opportunities-container::after {
+  bottom: 20%;
+  right: 15%;
+  width: 120px;
+  height: 120px;
+  background: rgba(144, 238, 144, 0.2);
+}
+
+/* Main Card */
+.career-main-card {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Header Section */
+.career-header {
+  background: linear-gradient(135deg, white 0%, #d6f5ff 100%);
+  color: #222;
+  padding: 60px 40px;
+  text-align: left;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.career-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.career-subtitle {
+  font-size: 1.3rem;
+  color: #444;
+  font-weight: 400;
+}
+
+/* Body Section */
+.career-body {
+  padding: 40px 60px;
+}
+
+/* Course Cards */
+.career-course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.career-course-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.career-course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border-color: white;
+}
+
+.career-course-card::before {
+  display: none;
+}
+
+.career-course-body {
+  padding: 30px 25px;
+  text-align: center;
+}
+
+.career-course-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.career-course-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.career-course-description {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+/* Buttons */
+.career-explore-btn {
+  background: white;
+  border: none;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.career-explore-btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+/* Category Cards */
+.career-category-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.career-category-card:hover {
+  transform: translateY(-5px);
+  border-color: white;
+}
+
+.career-category-header {
+  background: #f5faff;
+  padding: 20px;
+}
+
+.career-category-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Salary Section */
+.career-salary-section {
+  border: 2px solid #e0e0e0;
+  border-radius: 15px;
+  padding: 50px 30px;
+  text-align: center;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.career-salary-section:hover {
+  border-color: #a8e6ff;
+  transform: scale(1.03);
+}
+
+.career-salary-amount {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #28a745;
+}
+
+/* Back Button */
+.career-back-btn {
+  background: #4da3ff;
+  color: white;
+  border-radius: 25px;
+  border: none;
+  padding: 12px 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.career-back-btn:hover {
+  background: #358fe6;
+  transform: translateY(-3px);
+}
+
+/* Animations */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .career-body {
+    padding: 20px;
+  }
+  .career-title { font-size: 2.2rem; }
+  .career-subtitle { font-size: 1rem; }
+  .career-course-grid { grid-template-columns: 1fr; }
+}

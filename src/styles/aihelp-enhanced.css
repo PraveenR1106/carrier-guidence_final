@@ -1,0 +1,209 @@
+/* Premium Minimal AI Help Styling */
+
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', 'Inter', sans-serif;
+}
+
+body {
+  background: #f8f9fb;
+  color: #2c3e50;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Main Container */
+.aihelp-container {
+  background: #f8f9fb;
+  min-height: 100vh;
+  padding-top: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Main Card */
+.aihelp-main-card {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 1px solid #e6e6e6;
+  width: 95%;
+  max-width: 1100px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+/* Header */
+.aihelp-header {
+  background: linear-gradient(135deg, #ffffff, #f2f3f7);
+  color: #222;
+  padding: 50px 30px;
+  text-align: center;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.aihelp-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #1a1a1a;
+}
+
+.aihelp-subtitle {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+/* Quick Questions */
+.aihelp-quick-questions {
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 20px 0;
+  transition: 0.3s;
+}
+
+.aihelp-quick-questions:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.aihelp-quick-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.aihelp-quick-subtitle {
+  font-size: 0.95rem;
+  color: #777;
+}
+
+.aihelp-question-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.aihelp-question-badge {
+  background: #f2f3f7;
+  color: #333;
+  border: 1px solid #ddd;
+  border-radius: 18px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.aihelp-question-badge:hover {
+  background: #e6e9f0;
+  border-color: #ccc;
+  transform: translateY(-2px);
+}
+
+/* Form Section */
+.aihelp-form-section {
+  background: #fff;
+  border-radius: 18px;
+  border: 1px solid #eee;
+  padding: 20px;
+  margin-top: 15px;
+}
+
+.aihelp-form-label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.aihelp-textarea {
+  border-radius: 12px;
+  border: 1.5px solid #ddd;
+  font-size: 0.95rem;
+  padding: 12px;
+  resize: vertical;
+  transition: all 0.3s ease;
+  background: #fafafa;
+}
+
+.aihelp-textarea:focus {
+  border-color: #555;
+  outline: none;
+  background: #fff;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.05);
+}
+
+/* Submit Button */
+.aihelp-submit-btn {
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 14px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 20px;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.aihelp-submit-btn:hover:not(:disabled) {
+  background: #000;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+
+/* AI Response */
+.aihelp-response-card {
+  border-radius: 20px;
+  border: 1px solid #eee;
+  margin-top: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.aihelp-response-header {
+  background: #f2f3f7;
+  color: #222;
+  padding: 15px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.aihelp-response-body {
+  padding: 20px;
+  background: #fff;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* Alerts */
+.aihelp-error-alert, .aihelp-warning-alert {
+  border-radius: 12px;
+  font-size: 0.95rem;
+  background: #fff3f3;
+  border: 1px solid #f0dcdc;
+  color: #b30000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .aihelp-title {
+    font-size: 2rem;
+  }
+  .aihelp-subtitle {
+    font-size: 1rem;
+  }
+  .aihelp-question-badge {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+  }
+}
